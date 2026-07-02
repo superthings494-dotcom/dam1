@@ -1,0 +1,15 @@
+contracts/out/
+contracts/cache/
+contracts/deployments/
+contracts/.env
+indexer/node_modules/
+indexer/dist/
+indexer/.env
+web/node_modules/
+web/.next/
+web/.env.local
+.env
+*.log
+contracts/broadcast/
+**/.env
+**/keystores/

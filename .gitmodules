@@ -1,0 +1,12 @@
+[submodule "contracts/lib/forge-std"]
+	path = contracts/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "contracts/lib/vault-v2"]
+	path = contracts/lib/vault-v2
+	url = https://github.com/morpho-org/vault-v2
+[submodule "contracts/lib/vault-v2-deployment"]
+	path = contracts/lib/vault-v2-deployment
+	url = https://github.com/morpho-org/vault-v2-deployment
+[submodule "contracts/lib/openzeppelin-contracts"]
+	path = contracts/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts

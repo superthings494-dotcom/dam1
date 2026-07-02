@@ -1,0 +1,23 @@
+{
+  "name": "dam-indexer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "backfill": "tsx src/backfill.ts",
+    "watch": "tsx src/watch.ts",
+    "accrue": "tsx src/accrue.ts",
+    "compute": "tsx src/accrue.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "viem": "^2.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,7 @@
+# DAM RULES (STRICT)
+1) Never fill contract addresses / market IDs from memory. Leave TODO + verify on-chain.
+2) Never claim "verified" or "tests pass" without real raw output. No internet access here.
+3) Never modify Morpho core (vault-v2). Call via interfaces only.
+4) Never reimplement the money path (deposit/withdraw/fee). Use native features.
+5) Never abdicate gate configuration (reserved for future RWA/KYC).
+6) Cite function signatures only from installed lib/ source.
